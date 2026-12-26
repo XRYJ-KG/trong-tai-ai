@@ -10,6 +10,15 @@ Một tệp Python, không cần cài thư viện.
 python trong_tai.py vi-du/bao-cao.md --goc vi-du --nguon vi-du/so-lieu.csv
 ```
 
+```text
+DUNG  tep        doanh_thu.py:2  (có)
+SAI   tep        kiem_thu.py  (không có tệp này)
+DUNG  so         1.200  (có trong nguồn)
+NGHI  so         45  (không thấy trong nguồn)
+
+1 sai, 1 đáng nghi, 2 đúng
+```
+
 Báo cáo mẫu nhắc `kiem_thu.py` (không có) và con số 45% (nguồn không có). Công cụ bắt cả hai, mã thoát 1.
 
 ## Kiểm những gì
